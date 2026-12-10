@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/margin-label?ref=github)
 
-![Margin Label template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25c80-0199-705e-9575-504902456827/1796850239749.webp)
+![Margin Label](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25c80-0199-705e-9575-504902456827/1796850239749.webp)
 
 [Download the sample PDF](margin-label.pdf)
 

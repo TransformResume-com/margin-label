@@ -10,6 +10,14 @@
 
 A clean one-column resume for managers and experienced professionals. The name, title and one line of contact details are centred at the top. Each section has a thin blue line above it, with its small blue title in a narrow left margin and the content to the right, so the page is easy to scan. Jobs show employer and place, then role and dates, with bullet points below. Skills sit in three columns. Fits one A4 page.
 
+## Who this is for
+
+A clean one-column resume for managers and experienced professionals.
+
+## Keywords
+
+Margin Label resume template, Margin Label resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
